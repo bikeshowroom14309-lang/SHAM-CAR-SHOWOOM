@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    background: red;
+    padding: 10px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.login-btn {
+    padding: 5px 10px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: white;
+}
+
+.car-images img {
+    width: 300px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.cars-section {
+    text-align: center;
+    padding: 40px;
+}
+
+.car-card {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+.car-card img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.contact-section {
+    text-align: center;
+    padding: 40px;
+}
+
+form input, form textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+}
+
+form button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+}
